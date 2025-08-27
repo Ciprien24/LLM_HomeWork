@@ -1,0 +1,6 @@
+chromadb
+openai
+python-dotenv
+better-profanity
+gTTS
+streamlit

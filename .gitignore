@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.venv/
+venv/
+
+# Env & secrets
+.env
+
+# Project artifacts
+chroma_db/
+*.mp3
+cover.png
+
+# Tools & IDE
+.vscode/
+.idea/
+.pytest_cache/
+git branch -M main
+git remote add origin https://github.com/Ciprien24/LLM_HomeWork.git
+git push -u origin main
