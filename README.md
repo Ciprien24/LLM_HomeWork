@@ -13,7 +13,7 @@
 
 ## Setup
 ```bash
-## Add api key in .env file
+## Add api key in a .env file 
 
 # 1) Create & activate venv (Windows CMD)
 python -m venv venv
